@@ -3,142 +3,13 @@
     "faculty": "Beytepe Yemekhane",
     "uniId": "hacettepe",
     "facultyId": "beytepe",
-    "lastUpdated": "2026-11-30T12:41:39.497001+00:00",
-    "menuHash": "ac17e6b763cb47b35ee7d31e0aa4a9acadf292dcdf7244ea9f12aae91da56754",
+    "lastUpdated": "2026-12-01T20:10:29.378553+00:00",
+    "menuHash": "1afc8ea4c8a5ef9cdb97db7d8e124c7a208b0e5fc3c252acc0d8cb353f089c26",
     "menu": [
         {
-            "date": "2026-11-01",
-            "menuId": "hacettepe_2026-11-01",
-            "calories": 1021,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "name": "Gemici Çorba",
-                        "id": "gemici_corba"
-                    },
-                    {
-                        "name": "Etli Taze Fasulye",
-                        "id": "etli_taze_fasulye"
-                    },
-                    {
-                        "name": "Pirinç Pilavı",
-                        "id": "pirinc_pilavi"
-                    },
-                    {
-                        "name": "Meyve",
-                        "id": "meyve"
-                    },
-                    {
-                        "name": "* Etsiz Taze Fasulye",
-                        "id": "etsiz_taze_fasulye"
-                    },
-                    {
-                        "name": "* Pirinç Pilavı",
-                        "id": "pirinc_pilavi"
-                    },
-                    {
-                        "name": "* Turşu",
-                        "id": "tursu"
-                    },
-                    {
-                        "name": "* Meyve",
-                        "id": "meyve"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-11-02",
-            "menuId": "hacettepe_2026-11-02",
-            "calories": 1296,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "name": "Tandır Çorbası",
-                        "id": "tandir_corbasi"
-                    },
-                    {
-                        "name": "Izgara Köfte",
-                        "id": "izgara_kofte"
-                    },
-                    {
-                        "name": "Mor Dünya Salatası",
-                        "id": "mor_dunya_salatasi"
-                    },
-                    {
-                        "name": "Tulumba Tatlısı",
-                        "id": "tulumba_tatlisi"
-                    },
-                    {
-                        "name": "* Etsiz Kereviz",
-                        "id": "etsiz_kereviz"
-                    },
-                    {
-                        "name": "* Soslu Makarna",
-                        "id": "soslu_makarna"
-                    },
-                    {
-                        "name": "* Tahin Helvası",
-                        "id": "tahin_helvasi"
-                    },
-                    {
-                        "name": "* Meyve",
-                        "id": "meyve"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-11-03",
-            "menuId": "hacettepe_2026-11-03",
-            "calories": 1168,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "name": "Sebze Çorbası",
-                        "id": "sebze_corbasi"
-                    },
-                    {
-                        "name": "Fırın Patates",
-                        "id": "firin_patates"
-                    },
-                    {
-                        "name": "Bulgur Pilavı",
-                        "id": "bulgur_pilavi"
-                    },
-                    {
-                        "name": "Yoğurt",
-                        "id": "yogurt"
-                    },
-                    {
-                        "name": "* Sebze Çorbası",
-                        "id": "sebze_corbasi"
-                    },
-                    {
-                        "name": "* Etsiz Patates Yemeği",
-                        "id": "etsiz_patates_yemegi"
-                    },
-                    {
-                        "name": "* Bulgur Pilavı",
-                        "id": "bulgur_pilavi"
-                    },
-                    {
-                        "name": "* Meyve",
-                        "id": "meyve"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-11-04",
-            "menuId": "hacettepe_2026-11-04",
-            "calories": 1095,
+            "date": "2026-12-01",
+            "menuId": "hacettepe_2026-12-01",
+            "calories": 1092,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
@@ -147,63 +18,20 @@
                         "id": "tarhana_corbasi"
                     },
                     {
-                        "name": "Tavuk Baget",
-                        "id": "tavuk_baget"
+                        "name": "Etli Taze Fasulye",
+                        "id": "etli_taze_fasulye"
                     },
                     {
-                        "name": "Çin Salatası",
-                        "id": "cin_salatasi"
-                    },
-                    {
-                        "name": "Meyve",
-                        "id": "meyve"
-                    },
-                    {
-                        "name": "* Etsiz Türlü",
-                        "id": "etsiz_turlu"
-                    },
-                    {
-                        "name": "* Turşu",
-                        "id": "tursu"
-                    },
-                    {
-                        "name": "* Çin Salatası",
-                        "id": "cin_salatasi"
-                    },
-                    {
-                        "name": "* Meyve",
-                        "id": "meyve"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-11-05",
-            "menuId": "hacettepe_2026-11-05",
-            "calories": 1163,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "name": "Domates Çorbası",
-                        "id": "domates_corbasi"
-                    },
-                    {
-                        "name": "Yoğ. Kabak Dolma",
-                        "id": "yog_kabak_dolma"
-                    },
-                    {
-                        "name": "Patatesli Tepsi Börek",
-                        "id": "patatesli_tepsi_borek"
+                        "name": "Soslu Makarna",
+                        "id": "soslu_makarna"
                     },
                     {
                         "name": "Hoşaf",
                         "id": "hosaf"
                     },
                     {
-                        "name": "* Etsiz Kabak Dolma",
-                        "id": "etsiz_kabak_dolma"
+                        "name": "* Etsiz Taze Fasulye",
+                        "id": "etsiz_taze_fasulye"
                     },
                     {
                         "name": "* Soslu Makarna",
@@ -222,35 +50,78 @@
             }
         },
         {
-            "date": "2026-11-06",
-            "menuId": "hacettepe_2026-11-06",
-            "calories": 1357,
+            "date": "2026-12-02",
+            "menuId": "hacettepe_2026-12-02",
+            "calories": 832,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "name": "Alaca Çorbası",
-                        "id": "alaca_corbasi"
+                        "name": "Sebze Çorbası",
+                        "id": "sebze_corbasi"
                     },
                     {
-                        "name": "Julyen Kebap (p.patates)",
-                        "id": "julyen_kebap_ppatates"
+                        "name": "Hamburger Köfte",
+                        "id": "hamburger_kofte"
                     },
                     {
-                        "name": "Kış Salatası",
-                        "id": "kis_salatasi"
+                        "name": "Piyaz",
+                        "id": "piyaz"
                     },
                     {
-                        "name": "Brownie",
-                        "id": "brownie"
+                        "name": "Meyve",
+                        "id": "meyve"
                     },
                     {
-                        "name": "* Alaca Çorbası",
-                        "id": "alaca_corbasi"
+                        "name": "* Sebze Çorbası",
+                        "id": "sebze_corbasi"
                     },
                     {
-                        "name": "* Etsiz Mantar Sote",
-                        "id": "etsiz_mantar_sote"
+                        "name": "* Etsiz Ispanak",
+                        "id": "etsiz_ispanak"
+                    },
+                    {
+                        "name": "* Piyaz",
+                        "id": "piyaz"
+                    },
+                    {
+                        "name": "* Meyve",
+                        "id": "meyve"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-12-03",
+            "menuId": "hacettepe_2026-12-03",
+            "calories": 1236,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Domates Çorbası",
+                        "id": "domates_corbasi"
+                    },
+                    {
+                        "name": "Etli Bezelye",
+                        "id": "etli_bezelye"
+                    },
+                    {
+                        "name": "Cevizli Erişte",
+                        "id": "cevizli_eriste"
+                    },
+                    {
+                        "name": "Yoğurtlu Coleslaw",
+                        "id": "yogurtlu_coleslaw"
+                    },
+                    {
+                        "name": "* Etsiz Bezelye",
+                        "id": "etsiz_bezelye"
+                    },
+                    {
+                        "name": "* Cevizli Erişte",
+                        "id": "cevizli_eriste"
                     },
                     {
                         "name": "* Kış Salatası",
@@ -265,52 +136,9 @@
             }
         },
         {
-            "date": "2026-11-07",
-            "menuId": "hacettepe_2026-11-07",
-            "calories": 1102,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "name": "Mısır Çorbası",
-                        "id": "misir_corbasi"
-                    },
-                    {
-                        "name": "Etli Kuru Fasulye",
-                        "id": "etli_kuru_fasulye"
-                    },
-                    {
-                        "name": "Şeh. Pirinç Pilavı",
-                        "id": "seh_pirinc_pilavi"
-                    },
-                    {
-                        "name": "Cacık",
-                        "id": "cacik"
-                    },
-                    {
-                        "name": "* Etsiz Kuru Fasulye",
-                        "id": "etsiz_kuru_fasulye"
-                    },
-                    {
-                        "name": "* Şeh. Pirinç Pilavı",
-                        "id": "seh_pirinc_pilavi"
-                    },
-                    {
-                        "name": "* Turşu",
-                        "id": "tursu"
-                    },
-                    {
-                        "name": "* Meyve",
-                        "id": "meyve"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-11-08",
-            "menuId": "hacettepe_2026-11-08",
-            "calories": 1428,
+            "date": "2026-12-04",
+            "menuId": "hacettepe_2026-12-04",
+            "calories": 1190,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
@@ -319,12 +147,12 @@
                         "id": "mercimek_corbasi"
                     },
                     {
-                        "name": "İzmir Köfte",
-                        "id": "izmir_kofte"
+                        "name": "Tavuk But",
+                        "id": "tavuk_but"
                     },
                     {
-                        "name": "Cevizli Erişte",
-                        "id": "cevizli_eriste"
+                        "name": "Şehriyeli Pirinç Pilavı",
+                        "id": "sehriyeli_pirinc_pilavi"
                     },
                     {
                         "name": "Meyve",
@@ -335,12 +163,12 @@
                         "id": "mercimek_corbasi"
                     },
                     {
-                        "name": "* Etsiz Ispanak",
-                        "id": "etsiz_ispanak"
+                        "name": "* Etsiz Türlü",
+                        "id": "etsiz_turlu"
                     },
                     {
-                        "name": "* Cevizli Erişte",
-                        "id": "cevizli_eriste"
+                        "name": "* Şehriyeli Pirinç Pilavı",
+                        "id": "sehriyeli_pirinc_pilavi"
                     },
                     {
                         "name": "* Meyve",
@@ -351,35 +179,78 @@
             }
         },
         {
-            "date": "2026-11-09",
-            "menuId": "hacettepe_2026-11-09",
-            "calories": 1253,
+            "date": "2026-12-05",
+            "menuId": "hacettepe_2026-12-05",
+            "calories": 1339,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "name": "Domates Çorbası",
-                        "id": "domates_corbasi"
+                        "name": "Erzincan Çorbası",
+                        "id": "erzincan_corbasi"
                     },
                     {
-                        "name": "Patlıcan Musakka",
-                        "id": "patlican_musakka"
+                        "name": "Kıy. Karnabahar",
+                        "id": "kiy_karnabahar"
                     },
                     {
-                        "name": "Ezogelin Pilavı",
-                        "id": "ezogelin_pilavi"
+                        "name": "Spagetti Napoliten",
+                        "id": "spagetti_napoliten"
                     },
                     {
-                        "name": "Cacık",
-                        "id": "cacik"
+                        "name": "Keşkül",
+                        "id": "keskul"
                     },
                     {
-                        "name": "* Etsiz Patlıcan Musakka",
-                        "id": "etsiz_patlican_musakka"
+                        "name": "* Etsiz Karnabahar",
+                        "id": "etsiz_karnabahar"
                     },
                     {
-                        "name": "* Ezogelin Pilavı",
-                        "id": "ezogelin_pilavi"
+                        "name": "* Spagetti Napoliten",
+                        "id": "spagetti_napoliten"
+                    },
+                    {
+                        "name": "* Tahin Helvası",
+                        "id": "tahin_helvasi"
+                    },
+                    {
+                        "name": "* Meyve",
+                        "id": "meyve"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-12-06",
+            "menuId": "hacettepe_2026-12-06",
+            "calories": 1080,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Brokoli Çorbası",
+                        "id": "brokoli_corbasi"
+                    },
+                    {
+                        "name": "Bahçevan Kebap",
+                        "id": "bahcevan_kebap"
+                    },
+                    {
+                        "name": "Bulgur Pilavı",
+                        "id": "bulgur_pilavi"
+                    },
+                    {
+                        "name": "Ayran",
+                        "id": "ayran"
+                    },
+                    {
+                        "name": "* Etsiz Patates Yemeği",
+                        "id": "etsiz_patates_yemegi"
+                    },
+                    {
+                        "name": "* Bulgur Pilavı",
+                        "id": "bulgur_pilavi"
                     },
                     {
                         "name": "* Turşu",
@@ -394,27 +265,31 @@
             }
         },
         {
-            "date": "2026-11-10",
-            "menuId": "hacettepe_2026-11-10",
-            "calories": 983,
+            "date": "2026-12-07",
+            "menuId": "hacettepe_2026-12-07",
+            "calories": 1180,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "name": "Brokoli Çorbası",
-                        "id": "brokoli_corbasi"
+                        "name": "Şehriye Çorbası",
+                        "id": "sehriye_corbasi"
                     },
                     {
-                        "name": "Tavuklu Pirinç Dilimi",
-                        "id": "tavuklu_pirinc_dilimi"
+                        "name": "Etli Kuru Fasulye",
+                        "id": "etli_kuru_fasulye"
                     },
                     {
-                        "name": "Kış Salatası",
-                        "id": "kis_salatasi"
+                        "name": "Pirinç Pilavı",
+                        "id": "pirinc_pilavi"
                     },
                     {
-                        "name": "Sakızlı Muhallebi",
-                        "id": "sakizli_muhallebi"
+                        "name": "Cacık",
+                        "id": "cacik"
+                    },
+                    {
+                        "name": "* Şehriye Çorbası",
+                        "id": "sehriye_corbasi"
                     },
                     {
                         "name": "* Etsiz Kuru Fasulye",
@@ -425,8 +300,133 @@
                         "id": "pirinc_pilavi"
                     },
                     {
-                        "name": "* Kış Salatası",
-                        "id": "kis_salatasi"
+                        "name": "* Turşu",
+                        "id": "tursu"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-12-08",
+            "menuId": "hacettepe_2026-12-08",
+            "calories": 971,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Kremalı Mantar Çorbası",
+                        "id": "kremali_mantar_corbasi"
+                    },
+                    {
+                        "name": "Püreli Tepsi Kebabı",
+                        "id": "pureli_tepsi_kebabi"
+                    },
+                    {
+                        "name": "Buğday Salata",
+                        "id": "bugday_salata"
+                    },
+                    {
+                        "name": "Meyve",
+                        "id": "meyve"
+                    },
+                    {
+                        "name": "* Etsiz Kapuska",
+                        "id": "etsiz_kapuska"
+                    },
+                    {
+                        "name": "* Buğday Salata",
+                        "id": "bugday_salata"
+                    },
+                    {
+                        "name": "* Tahin Helvası",
+                        "id": "tahin_helvasi"
+                    },
+                    {
+                        "name": "* Meyve",
+                        "id": "meyve"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-12-09",
+            "menuId": "hacettepe_2026-12-09",
+            "calories": 1070,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Hanımağa Çorbası",
+                        "id": "hanimaga_corbasi"
+                    },
+                    {
+                        "name": "Etli Terbiyeli Kereviz",
+                        "id": "etli_terbiyeli_kereviz"
+                    },
+                    {
+                        "name": "Pırasalı Börek",
+                        "id": "pirasali_borek"
+                    },
+                    {
+                        "name": "Hoşaf",
+                        "id": "hosaf"
+                    },
+                    {
+                        "name": "* Hanımağa Çorbası",
+                        "id": "hanimaga_corbasi"
+                    },
+                    {
+                        "name": "* Etsiz Kereviz",
+                        "id": "etsiz_kereviz"
+                    },
+                    {
+                        "name": "* Sade Erişte",
+                        "id": "sade_eriste"
+                    },
+                    {
+                        "name": "* Hoşaf",
+                        "id": "hosaf"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-12-10",
+            "menuId": "hacettepe_2026-12-10",
+            "calories": 1247,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Tarhana Çorbası",
+                        "id": "tarhana_corbasi"
+                    },
+                    {
+                        "name": "Akdeniz Usulü Hindi",
+                        "id": "akdeniz_usulu_hindi"
+                    },
+                    {
+                        "name": "Bulgur Pilavı",
+                        "id": "bulgur_pilavi"
+                    },
+                    {
+                        "name": "Magnolia",
+                        "id": "magnolia"
+                    },
+                    {
+                        "name": "* Etsiz Mantar Sote",
+                        "id": "etsiz_mantar_sote"
+                    },
+                    {
+                        "name": "* Bulgur Pilavı",
+                        "id": "bulgur_pilavi"
+                    },
+                    {
+                        "name": "* Turşu",
+                        "id": "tursu"
                     },
                     {
                         "name": "* Tahin Helvası",
@@ -437,39 +437,39 @@
             }
         },
         {
-            "date": "2026-11-11",
-            "menuId": "hacettepe_2026-11-11",
-            "calories": 1172,
+            "date": "2026-12-11",
+            "menuId": "hacettepe_2026-12-11",
+            "calories": 993,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "name": "Alaca Çorbası",
-                        "id": "alaca_corbasi"
+                        "name": "Domates Çorbası",
+                        "id": "domates_corbasi"
                     },
                     {
-                        "name": "Sebze Ögreten",
-                        "id": "sebze_ogreten"
+                        "name": "Etli Türlü",
+                        "id": "etli_turlu"
                     },
                     {
-                        "name": "Soslu Makarna",
-                        "id": "soslu_makarna"
+                        "name": "Pesto Soslu Makarna",
+                        "id": "pesto_soslu_makarna"
                     },
                     {
                         "name": "Meyve",
                         "id": "meyve"
                     },
                     {
-                        "name": "* Alaca Çorbası",
-                        "id": "alaca_corbasi"
-                    },
-                    {
-                        "name": "* Etsiz Ispanak",
-                        "id": "etsiz_ispanak"
+                        "name": "* Etsiz Türlü",
+                        "id": "etsiz_turlu"
                     },
                     {
                         "name": "* Soslu Makarna",
                         "id": "soslu_makarna"
+                    },
+                    {
+                        "name": "* Turşu",
+                        "id": "tursu"
                     },
                     {
                         "name": "* Meyve",
