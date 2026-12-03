@@ -3,8 +3,8 @@
     "faculty": "Beytepe Yemekhane",
     "uniId": "hacettepe",
     "facultyId": "beytepe",
-    "lastUpdated": "2026-12-01T20:10:29.378553+00:00",
-    "menuHash": "1afc8ea4c8a5ef9cdb97db7d8e124c7a208b0e5fc3c252acc0d8cb353f089c26",
+    "lastUpdated": "2026-12-03T01:21:03.964952+00:00",
+    "menuHash": "90e09fc439db718e78998654a41724f394f727d99d64394e890e5b7995eaed2d",
     "menu": [
         {
             "date": "2026-12-01",
@@ -65,8 +65,8 @@
                         "id": "hamburger_kofte"
                     },
                     {
-                        "name": "Piyaz",
-                        "id": "piyaz"
+                        "name": "Kuru Fasulye Piyaz",
+                        "id": "kuru_fasulye_piyaz"
                     },
                     {
                         "name": "Meyve",
