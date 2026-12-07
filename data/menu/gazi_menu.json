@@ -3,8 +3,8 @@
     "faculty": "Merkez Yemekhane",
     "uniId": "gazi",
     "facultyId": "merkez",
-    "lastUpdated": "2026-12-06T11:13:08.127852+00:00",
-    "menuHash": "ac2a6c97c978a698faf33991a1abea24fa41b47a20ba3061bb626a25e7716240",
+    "lastUpdated": "2026-12-07T12:25:36.424636+00:00",
+    "menuHash": "ad12d35fb063d3872b31c431acecac8991ebe07f026c51993a0e5be08f8129aa",
     "menu": [
         {
             "date": "2026-12-07",
@@ -169,8 +169,8 @@
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "yayla_corbasi",
-                        "name": "Yayla Çorbası"
+                        "id": "yarma_corbasi",
+                        "name": "Yarma Çorbası"
                     },
                     {
                         "id": "etli_kuru_fasulye",
@@ -270,8 +270,8 @@
                         "name": "Mevsim Türlü"
                     },
                     {
-                        "id": "tel_sehriyeli_pirinc_pilavi",
-                        "name": "Tel Şehriyeli Pirinç Pilavı"
+                        "id": "melek_pilavi",
+                        "name": "Melek Pilavı"
                     },
                     {
                         "id": "visneli_kup",
@@ -310,7 +310,7 @@
                     },
                     {
                         "id": "etsiz_kabak_yemegi",
-                        "name": "*Etsiz Kabak yemeği"
+                        "name": "*Etsiz Kabak Yemeği"
                     }
                 ],
                 "aksam": null
