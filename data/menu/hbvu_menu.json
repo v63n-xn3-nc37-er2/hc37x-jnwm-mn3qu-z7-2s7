@@ -3,8 +3,8 @@
     "faculty": "Merkez Yemekhane",
     "uniId": "hbvu",
     "facultyId": "merkez",
-    "lastUpdated": "2026-12-07T12:25:53.769345+00:00",
-    "menuHash": "af853e0f6d7708929dc25d029582ce55d08f16587adc85b14232f1ca641ea71c",
+    "lastUpdated": "2026-12-08T13:50:36.533062+00:00",
+    "menuHash": "e4bb34c0544cbddb1f61a001c81d76ed79afc32f6b297da5ea6bf55a8c572c0f",
     "menu": [
         {
             "date": "2026-12-01",
@@ -215,8 +215,8 @@
                         "name": "Şehriyeli Pirinç Pilavı"
                     },
                     {
-                        "id": "karisik_tursu",
-                        "name": "Karışık Turşu"
+                        "id": "mevsim_salata",
+                        "name": "Mevsim Salata"
                     }
                 ],
                 "aksam": null
