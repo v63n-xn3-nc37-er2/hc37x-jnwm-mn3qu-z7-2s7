@@ -3,8 +3,8 @@
     "faculty": "Merkez Yemekhane",
     "uniId": "gazi",
     "facultyId": "merkez",
-    "lastUpdated": "2026-12-09T15:46:06.004144+00:00",
-    "menuHash": "ad12d35fb063d3872b31c431acecac8991ebe07f026c51993a0e5be08f8129aa",
+    "lastUpdated": "2026-12-10T17:30:34.249714+00:00",
+    "menuHash": "e70e1ab2a4c75b430480a5ad9a39e576b32e7d392bf616633925675c4218f3c4",
     "menu": [
         {
             "date": "2026-12-07",
@@ -142,8 +142,8 @@
                         "name": "Ezogelin Çorbası"
                     },
                     {
-                        "id": "kiymalibezelye",
-                        "name": "KıymalıBezelye"
+                        "id": "kiymali_bezelye",
+                        "name": "Kıymalı Bezelye"
                     },
                     {
                         "id": "pirinc_pilavi",
@@ -270,16 +270,16 @@
                         "name": "Mevsim Türlü"
                     },
                     {
+                        "id": "etsiz_turlu",
+                        "name": "Etsiz Türlü"
+                    },
+                    {
                         "id": "melek_pilavi",
                         "name": "Melek Pilavı"
                     },
                     {
                         "id": "visneli_kup",
                         "name": "Vişneli Kup"
-                    },
-                    {
-                        "id": "etsiz_turlu",
-                        "name": "*Etsiz Türlü"
                     }
                 ],
                 "aksam": null
@@ -359,8 +359,8 @@
                         "name": "Hanımağa Çorbası"
                     },
                     {
-                        "id": "tavuk_bagetbrokoli_garnili",
-                        "name": "Tavuk Baget/Brokoli Garnili"
+                        "id": "tavuk_bagkabakhavuc_garn",
+                        "name": "Tavuk Bag/Kabak-Havuç Garn."
                     },
                     {
                         "id": "bulgur_pilavi",
@@ -386,16 +386,16 @@
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "sehriye_corbasi",
-                        "name": "Şehriye Çorbası"
+                        "id": "arpa_sehriye_corbasi",
+                        "name": "Arpa Şehriye Çorbası"
                     },
                     {
                         "id": "bahar_kofte",
                         "name": "Bahar Köfte"
                     },
                     {
-                        "id": "makarna",
-                        "name": "Makarna"
+                        "id": "soslu_makarna",
+                        "name": "Soslu Makarna"
                     },
                     {
                         "id": "baklava",
@@ -403,7 +403,7 @@
                     },
                     {
                         "id": "etsiz_kuru_fasulye",
-                        "name": "*Etsiz Kuru fasülye"
+                        "name": "*Etsiz Kuru Fasülye"
                     }
                 ],
                 "aksam": null
@@ -483,20 +483,24 @@
                         "name": "Ezogelin Çorbası"
                     },
                     {
-                        "id": "etsiz_bezelye",
-                        "name": "Etsiz Bezelye"
+                        "id": "kiymali",
+                        "name": "Kıymalı"
                     },
                     {
-                        "id": "kiymali_kol_boregi",
-                        "name": "Kıymalı Kol Böreği"
+                        "id": "bezelye",
+                        "name": "Bezelye"
+                    },
+                    {
+                        "id": "etsiz",
+                        "name": "Etsiz"
+                    },
+                    {
+                        "id": "soslu_makarna",
+                        "name": "Soslu Makarna"
                     },
                     {
                         "id": "yogurt",
                         "name": "Yoğurt"
-                    },
-                    {
-                        "id": "patatesli_kol_boregi",
-                        "name": "*Patatesli Kol Böreği"
                     }
                 ],
                 "aksam": null
@@ -519,7 +523,7 @@
                     },
                     {
                         "id": "kuru_fasulye_piyazi",
-                        "name": "Kuru fasülye Piyazı"
+                        "name": "Kuru Fasülye Piyazı"
                     },
                     {
                         "id": "limonlu_irmik_tatlisi",
@@ -576,20 +580,20 @@
                         "name": "Kafkas Çorbası"
                     },
                     {
-                        "id": "korili_tavuk_patates_kizartmasi",
-                        "name": "Körili Tavuk/ Patates Kızartması"
+                        "id": "mantarli_coban_kavurma",
+                        "name": "Mantarlı Çoban Kavurma"
                     },
                     {
-                        "id": "soslu_makarna",
-                        "name": "Soslu Makarna"
+                        "id": "melek_pilavi",
+                        "name": "Melek Pilavı"
                     },
                     {
                         "id": "meyve",
                         "name": "Meyve"
                     },
                     {
-                        "id": "etsiz_kabak",
-                        "name": "*Etsiz Kabak"
+                        "id": "mantar_kavurma",
+                        "name": "*Mantar Kavurma"
                     }
                 ],
                 "aksam": null
@@ -635,7 +639,7 @@
                     },
                     {
                         "id": "etsiz_nohut_yemegi",
-                        "name": "*Etsiz Nohut yemeği"
+                        "name": "*Etsiz Nohut Yemeği"
                     }
                 ],
                 "aksam": null
@@ -653,8 +657,8 @@
                         "name": "Ispanak Çorbası"
                     },
                     {
-                        "id": "coban_kavurma",
-                        "name": "Çoban Kavurma"
+                        "id": "tas_kebabi",
+                        "name": "Tas Kebabı"
                     },
                     {
                         "id": "bulgur_pilavi",
@@ -666,7 +670,7 @@
                     },
                     {
                         "id": "etsiz_patates_yemegi",
-                        "name": "*Etsiz Patates yemeği"
+                        "name": "*Etsiz Patates Yemeği"
                     }
                 ],
                 "aksam": null
@@ -728,7 +732,7 @@
                     },
                     {
                         "id": "etsiz_kuru_fasulye_yemegi",
-                        "name": "*Etsiz Kuru Fasülye yemeği"
+                        "name": "*Etsiz Kuru Fasülye Yemeği"
                     }
                 ],
                 "aksam": null
@@ -759,7 +763,7 @@
                     },
                     {
                         "id": "etsiz_taze_fasulye_yemegi",
-                        "name": "*Etsiz Taze  Fasülye yemeği"
+                        "name": "*Etsiz Taze  Fasülye Yemeği"
                     }
                 ],
                 "aksam": null
