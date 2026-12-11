@@ -3,516 +3,135 @@
     "faculty": "Merkez Yemekhane",
     "uniId": "hbvu",
     "facultyId": "merkez",
-    "lastUpdated": "2026-12-10T17:30:55.083831+00:00",
-    "menuHash": "e4bb34c0544cbddb1f61a001c81d76ed79afc32f6b297da5ea6bf55a8c572c0f",
+    "lastUpdated": "2026-03-05T08:11:31.540639+00:00",
+    "menuHash": "23237c4f234f9a990e0a63a72154b2d219a4b80a9e29a2a676644072759ddb20",
     "menu": [
         {
-            "date": "2026-12-01",
-            "menuId": "hbvu_2026-12-01",
-            "calories": 699,
+            "date": "2026-03-02",
+            "calories": 0,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "tarhana_corbasi",
-                        "name": "TARHANA ÇORBASI"
+                        "name": "Şehriye Çorbası"
                     },
                     {
-                        "id": "tavuk_sote",
-                        "name": "TAVUK SOTE"
-                    },
-                    {
-                        "id": "eriste",
-                        "name": "ERİŞTE"
-                    },
-                    {
-                        "id": "elma",
-                        "name": "ELMA"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-02",
-            "menuId": "hbvu_2026-12-02",
-            "calories": 761,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "mercimek_corbasi",
-                        "name": "MERCİMEK ÇORBASI"
-                    },
-                    {
-                        "id": "tavuk_doner",
-                        "name": "TAVUK DÖNER"
-                    },
-                    {
-                        "id": "tel_sehriyeli_bulgur_pilavi",
-                        "name": "TEL ŞEHRİYELİ BULGUR PİLAVI"
-                    },
-                    {
-                        "id": "ayran",
-                        "name": "AYRAN"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-03",
-            "menuId": "hbvu_2026-12-03",
-            "calories": 731,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "domates_corba",
-                        "name": "DOMATES ÇORBA"
-                    },
-                    {
-                        "id": "nohut_yemegi",
-                        "name": "NOHUT YEMEĞİ"
-                    },
-                    {
-                        "id": "pirinc_pilavi",
-                        "name": "PİRİNÇ PİLAVI"
-                    },
-                    {
-                        "id": "paket_yogurt",
-                        "name": "PAKET YOĞURT"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-04",
-            "menuId": "hbvu_2026-12-04",
-            "calories": 913,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "sebze_corba",
-                        "name": "SEBZE ÇORBA"
-                    },
-                    {
-                        "id": "etli_firin_guvec",
-                        "name": "ETLİ FIRIN GÜVEÇ"
-                    },
-                    {
-                        "id": "salcali_makarna",
-                        "name": "SALÇALI MAKARNA"
-                    },
-                    {
-                        "id": "limonlu_muhallebi",
-                        "name": "LİMONLU MUHALLEBİ"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-07",
-            "menuId": "hbvu_2026-12-07",
-            "calories": 646,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "sebze_corba",
-                        "name": "Sebze Çorba"
-                    },
-                    {
-                        "id": "taze_fasulyehamburger",
-                        "name": "Taze Fasulye/Hamburger"
-                    },
-                    {
-                        "id": "arpa_sehriyeli_pirinc_pilaviparmak_patates",
-                        "name": "Arpa şehriyeli Pirinç Pilavı/Parmak Patates"
-                    },
-                    {
-                        "id": "paket_yogurtgazli_icecek",
-                        "name": "Paket Yoğurt/Gazlı İçecek"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-08",
-            "menuId": "hbvu_2026-12-08",
-            "calories": 762,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "domates_corba",
-                        "name": "Domates Çorba"
-                    },
-                    {
-                        "id": "tavuk_kavurma",
-                        "name": "Tavuk Kavurma"
-                    },
-                    {
-                        "id": "peynirli_makarna",
-                        "name": "Peynirli Makarna"
-                    },
-                    {
-                        "id": "portakal",
-                        "name": "Portakal"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-09",
-            "menuId": "hbvu_2026-12-09",
-            "calories": 636,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "mercimek_corba",
-                        "name": "Mercimek Çorba"
-                    },
-                    {
-                        "id": "et_doner",
-                        "name": "Et Döner"
-                    },
-                    {
-                        "id": "tereyagli_bulgur_pilavi",
-                        "name": "Tereyağlı Bulgur Pilavı"
-                    },
-                    {
-                        "id": "ayran",
-                        "name": "Ayran"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-10",
-            "menuId": "hbvu_2026-12-10",
-            "calories": 1085,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "tarhana_corba",
-                        "name": "Tarhana Çorba"
-                    },
-                    {
-                        "id": "tavuk_cordon_bluepatates_kizartmasi",
-                        "name": "Tavuk Cordon Blue+Patates kızartması"
-                    },
-                    {
-                        "id": "sehriyeli_pirinc_pilavi",
-                        "name": "Şehriyeli Pirinç Pilavı"
-                    },
-                    {
-                        "id": "mevsim_salata",
-                        "name": "Mevsim Salata"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-11",
-            "menuId": "hbvu_2026-12-11",
-            "calories": 930,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "tel_sehriyeli_corba",
-                        "name": "Tel şehriyeli Çorba"
-                    },
-                    {
-                        "id": "barbunya_yemegi",
-                        "name": "Barbunya Yemeği"
-                    },
-                    {
-                        "id": "eriste",
-                        "name": "Erişte"
-                    },
-                    {
-                        "id": "supangle",
-                        "name": "Supangle"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-14",
-            "menuId": "hbvu_2026-12-14",
-            "calories": 1075,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "tarhana_corba",
-                        "name": "Tarhana Çorba"
-                    },
-                    {
-                        "id": "pureli_et_sote",
-                        "name": "Püreli Et Sote"
-                    },
-                    {
-                        "id": "bulgur_pilavi",
-                        "name": "Bulgur Pilavı"
-                    },
-                    {
-                        "id": "sutlac",
-                        "name": "Sütlaç"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-15",
-            "menuId": "hbvu_2026-12-15",
-            "calories": 795,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "domates_corba",
-                        "name": "Domates Çorba"
-                    },
-                    {
-                        "id": "tavuk_doner",
-                        "name": "Tavuk Döner"
-                    },
-                    {
-                        "id": "sehriyeli_pirinc_pilavi",
-                        "name": "Şehriyeli Pirinç Pilavı"
-                    },
-                    {
-                        "id": "ayran",
-                        "name": "Ayran"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-16",
-            "menuId": "hbvu_2026-12-16",
-            "calories": 655,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "mercimek_corba",
-                        "name": "Mercimek Çorba"
-                    },
-                    {
-                        "id": "gemici_usulu_kuru_fasulye",
-                        "name": "Gemici usulu Kuru Fasulye"
-                    },
-                    {
-                        "id": "sehriyeli_bulgur_pilavi",
-                        "name": "Şehriyeli Bulgur Pilavı"
-                    },
-                    {
-                        "id": "mevsim_salata",
-                        "name": "Mevsim Salata"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-17",
-            "menuId": "hbvu_2026-12-17",
-            "calories": 897,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "tarhana_corba",
-                        "name": "Tarhana Çorba"
-                    },
-                    {
-                        "id": "tavuk_izgara_bagetpatates_kizartmasi",
-                        "name": "Tavuk ızgara baget+Patates Kızartması"
-                    },
-                    {
-                        "id": "sehriyeli_pirinc_pilavi",
-                        "name": "Şehriyeli Pirinç Pilavı"
-                    },
-                    {
-                        "id": "armut",
-                        "name": "Armut"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-18",
-            "menuId": "hbvu_2026-12-18",
-            "calories": 805,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "misir_corba",
-                        "name": "Mısır Çorba"
-                    },
-                    {
-                        "id": "kiymali_bezelye_yemegi",
-                        "name": "Kıymalı Bezelye Yemeği"
-                    },
-                    {
-                        "id": "su_boregi",
-                        "name": "Su Böreği"
-                    },
-                    {
-                        "id": "paket_yogurt",
-                        "name": "Paket Yoğurt"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-21",
-            "menuId": "hbvu_2026-12-21",
-            "calories": 860,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "tarhana_corba",
-                        "name": "Tarhana Çorba"
-                    },
-                    {
-                        "id": "macar_gulas",
-                        "name": "Macar Gülaş"
-                    },
-                    {
-                        "id": "sehriyeli_pirinc_pilavi",
-                        "name": "Şehriyeli Pirinç Pilavı"
-                    },
-                    {
-                        "id": "muz",
-                        "name": "Muz"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-22",
-            "menuId": "hbvu_2026-12-22",
-            "calories": 780,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "misir_corba",
-                        "name": "Mısır Çorba"
-                    },
-                    {
-                        "id": "tavuk_roti",
-                        "name": "Tavuk Roti"
-                    },
-                    {
-                        "id": "sebzeli_bulgur_pilavi",
-                        "name": "Sebzeli Bulgur Pilavı"
-                    },
-                    {
-                        "id": "findikli_keskul",
-                        "name": "Fındıklı Keşkül"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-23",
-            "menuId": "hbvu_2026-12-23",
-            "calories": 715,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "mercimek_corba",
-                        "name": "Mercimek Çorba"
-                    },
-                    {
-                        "id": "patates_yemegi",
-                        "name": "Patates Yemeği"
-                    },
-                    {
-                        "id": "sehriyeli_pirinc_pilavi",
-                        "name": "Şehriyeli Pirinç Pilavı"
-                    },
-                    {
-                        "id": "paket_yogurt",
-                        "name": "Paket Yoğurt"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-24",
-            "menuId": "hbvu_2026-12-24",
-            "calories": 930,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "sebze_corba",
-                        "name": "Sebze Çorba"
-                    },
-                    {
-                        "id": "firinda_kiymali_karnabahar",
-                        "name": "Fırında Kıymalı Karnabahar"
-                    },
-                    {
-                        "id": "soslu_makarna",
-                        "name": "Soslu Makarna"
-                    },
-                    {
-                        "id": "gazli_icecek",
-                        "name": "Gazlı İçecek"
-                    }
-                ],
-                "aksam": null
-            }
-        },
-        {
-            "date": "2026-12-25",
-            "menuId": "hbvu_2026-12-25",
-            "calories": 595,
-            "meals": {
-                "kahvalti": [],
-                "oglen": [
-                    {
-                        "id": "ezogelin_corba",
-                        "name": "Ezogelin Çorba"
-                    },
-                    {
-                        "id": "nohut_yemegi",
                         "name": "Nohut Yemeği"
                     },
                     {
-                        "id": "sehriyeli_bulgur_pilavi",
-                        "name": "Şehriyeli Bulgur Pilavı"
+                        "name": "Pirinç Pilavı"
                     },
                     {
-                        "id": "karisik_tursu",
+                        "name": "Cacık"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-03",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Yayla Çorbası"
+                    },
+                    {
+                        "name": "Tavuk Sote"
+                    },
+                    {
+                        "name": "Makarna"
+                    },
+                    {
+                        "name": "Salata"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-04",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Yörük Çorbası"
+                    },
+                    {
+                        "name": "Mengen Musakka"
+                    },
+                    {
+                        "name": "Pirinç Pilavı"
+                    },
+                    {
+                        "name": "Paket Yoğurt"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-05",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Mercimek Çorbası"
+                    },
+                    {
+                        "name": "İzmir Köfte"
+                    },
+                    {
+                        "name": "Makarna"
+                    },
+                    {
+                        "name": "Ayran"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-06",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Domates Çorbası"
+                    },
+                    {
+                        "name": "Tas Kebabı"
+                    },
+                    {
+                        "name": "Bulgur Pilavı"
+                    },
+                    {
+                        "name": "Meyve"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-09",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Yayla Çorbası"
+                    },
+                    {
+                        "name": "Kuru Fasülye"
+                    },
+                    {
+                        "name": "Pirinç Pilavı"
+                    },
+                    {
                         "name": "Karışık Turşu"
                     }
                 ],
@@ -520,80 +139,65 @@
             }
         },
         {
-            "date": "2026-12-28",
-            "menuId": "hbvu_2026-12-28",
-            "calories": 785,
+            "date": "2026-03-10",
+            "calories": 0,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "mercimek_corba",
-                        "name": "Mercimek Çorba"
+                        "name": "Köylüm Çorbası"
                     },
                     {
-                        "id": "tavuk_pirzola",
-                        "name": "Tavuk Pirzola"
+                        "name": "Çıtır Tavuk"
                     },
                     {
-                        "id": "sehriyeli_pirinc_pilavi",
-                        "name": "Şehriyeli Pirinç Pilavı"
+                        "name": "Spagetti"
                     },
                     {
-                        "id": "mandalina",
-                        "name": "Mandalina"
+                        "name": "Meyve Suyu"
                     }
                 ],
                 "aksam": null
             }
         },
         {
-            "date": "2026-12-29",
-            "menuId": "hbvu_2026-12-29",
-            "calories": 970,
+            "date": "2026-03-11",
+            "calories": 0,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "yayla_corba",
-                        "name": "Yayla Çorba"
+                        "name": "Ezogelin Çorbası"
                     },
                     {
-                        "id": "firinda_patates_oturtma",
-                        "name": "Fırında Patates Oturtma"
+                        "name": "Orman Kebabı"
                     },
                     {
-                        "id": "soslu_makarna",
-                        "name": "Soslu Makarna"
+                        "name": "Bulgur Pilavı"
                     },
                     {
-                        "id": "trilice",
-                        "name": "Triliçe"
+                        "name": "Meyve"
                     }
                 ],
                 "aksam": null
             }
         },
         {
-            "date": "2026-12-30",
-            "menuId": "hbvu_2026-12-30",
-            "calories": 715,
+            "date": "2026-03-12",
+            "calories": 0,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "sebze_corba",
-                        "name": "Sebze Çorba"
+                        "name": "Tarhana Çorbası"
                     },
                     {
-                        "id": "tavuk_doner",
-                        "name": "Tavuk Döner"
+                        "name": "Izgara Köfte"
                     },
                     {
-                        "id": "tereyagli_sehriyeli_bulgur_pilavi",
-                        "name": "Tereyağlı şehriyeli Bulgur Pilavı"
+                        "name": "Makarna"
                     },
                     {
-                        "id": "ayran",
                         "name": "Ayran"
                     }
                 ],
@@ -601,27 +205,255 @@
             }
         },
         {
-            "date": "2026-12-31",
-            "menuId": "hbvu_2026-12-31",
-            "calories": 1160,
+            "date": "2026-03-13",
+            "calories": 0,
             "meals": {
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "mercimek_corba",
-                        "name": "Mercimek Çorba"
+                        "name": "Arabaşı Çorbası"
                     },
                     {
-                        "id": "et_kavurmalavas",
-                        "name": "Et Kavurma+Lavaş"
+                        "name": "Patates Oturtma"
                     },
                     {
-                        "id": "misirli_pirinc_pilavi",
-                        "name": "Mısırlı Pirinç Pilavı"
+                        "name": "Pirinç Pilavı"
                     },
                     {
-                        "id": "yilbasi_tatlisi",
-                        "name": "Yılbaşı Tatlısı"
+                        "name": "Tatlı"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-16",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Süzme Mercimek"
+                    },
+                    {
+                        "name": "Pilav Üstü Tavuk Döner"
+                    },
+                    {
+                        "name": "Salata"
+                    },
+                    {
+                        "name": "Ayran"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-17",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Tavuk Suyu Çorba"
+                    },
+                    {
+                        "name": "Taze Fasulye"
+                    },
+                    {
+                        "name": "Makarna"
+                    },
+                    {
+                        "name": "Meyve"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-18",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Yeşil Mercimek Çorbası"
+                    },
+                    {
+                        "name": "Karnıyarık"
+                    },
+                    {
+                        "name": "Pirinç Pilavı"
+                    },
+                    {
+                        "name": "Cacık"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-19",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Arife Günü"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-23",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Ezogelin Çorbası"
+                    },
+                    {
+                        "name": "Hamburger"
+                    },
+                    {
+                        "name": "Elma Dilim Patates"
+                    },
+                    {
+                        "name": "Ayran"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-24",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Toyga Çorbası"
+                    },
+                    {
+                        "name": "Köri Soslu Tavuk"
+                    },
+                    {
+                        "name": "Pirinç Pilavı"
+                    },
+                    {
+                        "name": "Meyve"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-25",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Domates Çorbası"
+                    },
+                    {
+                        "name": "Püreli Köfte"
+                    },
+                    {
+                        "name": "Makarna"
+                    },
+                    {
+                        "name": "Salata"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-26",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Arabaşı Çorbası"
+                    },
+                    {
+                        "name": "Ispanak Yemeği"
+                    },
+                    {
+                        "name": "Cevizli Erişte"
+                    },
+                    {
+                        "name": "Tatlı"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-27",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Şehriye Çorbası"
+                    },
+                    {
+                        "name": "Çökertme Kebabı"
+                    },
+                    {
+                        "name": "Sade Pirinç Pilavı"
+                    },
+                    {
+                        "name": "Meyve"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-30",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Süzme Mercimek"
+                    },
+                    {
+                        "name": "Pilav Üstü Et Döner"
+                    },
+                    {
+                        "name": "Salata"
+                    },
+                    {
+                        "name": "Ayran"
+                    }
+                ],
+                "aksam": null
+            }
+        },
+        {
+            "date": "2026-03-31",
+            "calories": 0,
+            "meals": {
+                "kahvalti": [],
+                "oglen": [
+                    {
+                        "name": "Sebze Çorbası"
+                    },
+                    {
+                        "name": "Pirzola Tavuk"
+                    },
+                    {
+                        "name": "Makarna"
+                    },
+                    {
+                        "name": "Tatlı"
                     }
                 ],
                 "aksam": null
