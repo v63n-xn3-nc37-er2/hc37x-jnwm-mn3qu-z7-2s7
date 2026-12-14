@@ -3,8 +3,8 @@
     "faculty": "Merkez Yemekhane",
     "uniId": "gazi",
     "facultyId": "merkez",
-    "lastUpdated": "2026-12-13T16:53:22.329063+00:00",
-    "menuHash": "e70e1ab2a4c75b430480a5ad9a39e576b32e7d392bf616633925675c4218f3c4",
+    "lastUpdated": "2026-12-14T18:14:58.452582+00:00",
+    "menuHash": "916c7bd12a5306912274d36abbe47bfd7dbc4d91fc21813cc1332b42f8bb6ea6",
     "menu": [
         {
             "date": "2026-12-07",
@@ -394,12 +394,12 @@
                         "name": "Bahar Köfte"
                     },
                     {
-                        "id": "soslu_makarna",
-                        "name": "Soslu Makarna"
+                        "id": "ispanakli_kol_boregi",
+                        "name": "Ispanaklı Kol Böreği"
                     },
                     {
-                        "id": "baklava",
-                        "name": "Baklava"
+                        "id": "sup",
+                        "name": "Sup"
                     },
                     {
                         "id": "etsiz_kuru_fasulye",
