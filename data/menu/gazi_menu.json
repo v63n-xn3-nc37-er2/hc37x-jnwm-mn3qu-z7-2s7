@@ -3,8 +3,8 @@
     "faculty": "Merkez Yemekhane",
     "uniId": "gazi",
     "facultyId": "merkez",
-    "lastUpdated": "2026-12-14T18:14:58.452582+00:00",
-    "menuHash": "916c7bd12a5306912274d36abbe47bfd7dbc4d91fc21813cc1332b42f8bb6ea6",
+    "lastUpdated": "2026-12-15T22:26:02.414282+00:00",
+    "menuHash": "d149c2f7dac77a66a9d245bba5d6311a12787a2ec703cf1ab064481b2490418d",
     "menu": [
         {
             "date": "2026-12-07",
@@ -208,16 +208,20 @@
                         "name": "Kıymalı Ispanak-yoğurt"
                     },
                     {
+                        "id": "etsiz",
+                        "name": "Etsiz"
+                    },
+                    {
+                        "id": "ispanak",
+                        "name": "Ispanak"
+                    },
+                    {
                         "id": "bulgur_pilavi",
                         "name": "Bulgur Pilavı"
                     },
                     {
                         "id": "meyve",
                         "name": "Meyve"
-                    },
-                    {
-                        "id": "mantar_kavurma",
-                        "name": "*Mantar Kavurma"
                     }
                 ],
                 "aksam": null
@@ -309,8 +313,8 @@
                         "name": "Salata"
                     },
                     {
-                        "id": "etsiz_kabak_yemegi",
-                        "name": "*Etsiz Kabak Yemeği"
+                        "id": "etsiz_bezelye",
+                        "name": "*Etsiz Bezelye"
                     }
                 ],
                 "aksam": null
