@@ -3,8 +3,8 @@
     "faculty": "Merkez Yemekhane",
     "uniId": "gazi",
     "facultyId": "merkez",
-    "lastUpdated": "2026-12-15T22:26:02.414282+00:00",
-    "menuHash": "d149c2f7dac77a66a9d245bba5d6311a12787a2ec703cf1ab064481b2490418d",
+    "lastUpdated": "2026-12-16T13:51:32.127598+00:00",
+    "menuHash": "a29bfbc20c2fc292392e6d9cdc80b093031ddfc545b5a0f3747ee72ba8137712",
     "menu": [
         {
             "date": "2026-12-07",
@@ -375,8 +375,8 @@
                         "name": "Yoğurtlu Kereviz"
                     },
                     {
-                        "id": "mantar_kavurma",
-                        "name": "*Mantar Kavurma"
+                        "id": "etsiz_kabak",
+                        "name": "*Etsiz Kabak"
                     }
                 ],
                 "aksam": null
