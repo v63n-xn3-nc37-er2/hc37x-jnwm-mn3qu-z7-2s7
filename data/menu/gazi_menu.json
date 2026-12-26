@@ -3,8 +3,8 @@
     "faculty": "Merkez Yemekhane",
     "uniId": "gazi",
     "facultyId": "merkez",
-    "lastUpdated": "2026-12-25T09:42:55.830909+00:00",
-    "menuHash": "a29bfbc20c2fc292392e6d9cdc80b093031ddfc545b5a0f3747ee72ba8137712",
+    "lastUpdated": "2026-12-26T09:16:49.492783+00:00",
+    "menuHash": "24e987d95d2707e77ff203917d5b0068b01106a74cfa7e24a73845bb0b3fbbc5",
     "menu": [
         {
             "date": "2026-12-07",
@@ -487,24 +487,24 @@
                         "name": "Ezogelin Çorbası"
                     },
                     {
-                        "id": "kiymali",
-                        "name": "Kıymalı"
-                    },
-                    {
-                        "id": "bezelye",
-                        "name": "Bezelye"
+                        "id": "coban_kavurma",
+                        "name": "Çoban Kavurma"
                     },
                     {
                         "id": "etsiz",
                         "name": "Etsiz"
                     },
                     {
-                        "id": "soslu_makarna",
-                        "name": "Soslu Makarna"
+                        "id": "patates",
+                        "name": "Patates"
                     },
                     {
-                        "id": "yogurt",
-                        "name": "Yoğurt"
+                        "id": "melek_pilavi",
+                        "name": "Melek Pilavı"
+                    },
+                    {
+                        "id": "meyve",
+                        "name": "Meyve"
                     }
                 ],
                 "aksam": null
@@ -584,20 +584,24 @@
                         "name": "Kafkas Çorbası"
                     },
                     {
-                        "id": "mantarli_coban_kavurma",
-                        "name": "Mantarlı Çoban Kavurma"
+                        "id": "kiymali_bezelye",
+                        "name": "Kıymalı Bezelye"
                     },
                     {
-                        "id": "melek_pilavi",
-                        "name": "Melek Pilavı"
+                        "id": "etsiz",
+                        "name": "Etsiz"
                     },
                     {
-                        "id": "meyve",
-                        "name": "Meyve"
+                        "id": "bezelye",
+                        "name": "Bezelye"
                     },
                     {
-                        "id": "mantar_kavurma",
-                        "name": "*Mantar Kavurma"
+                        "id": "soslu_makarna",
+                        "name": "Soslu Makarna"
+                    },
+                    {
+                        "id": "yogurt",
+                        "name": "Yoğurt"
                     }
                 ],
                 "aksam": null
