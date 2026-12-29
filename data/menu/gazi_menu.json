@@ -3,8 +3,8 @@
     "faculty": "Merkez Yemekhane",
     "uniId": "gazi",
     "facultyId": "merkez",
-    "lastUpdated": "2026-12-28T10:40:00.658197+00:00",
-    "menuHash": "24e987d95d2707e77ff203917d5b0068b01106a74cfa7e24a73845bb0b3fbbc5",
+    "lastUpdated": "2026-12-29T10:17:03.816424+00:00",
+    "menuHash": "95bba31b8b6338ad648148c0cadcfb56145e46100627c6712da5aba95800a675",
     "menu": [
         {
             "date": "2026-12-07",
@@ -630,24 +630,24 @@
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "mercimek_corbasi",
-                        "name": "Mercimek Çorbası"
+                        "id": "ispanak_corbasi",
+                        "name": "Ispanak Çorbası"
                     },
                     {
-                        "id": "etli_nohut",
-                        "name": "Etli Nohut"
+                        "id": "et_sote",
+                        "name": "Et Sote"
                     },
                     {
-                        "id": "pirinc_pilavi",
-                        "name": "Pirinç Pilavı"
+                        "id": "bulgur_pilavi",
+                        "name": "Bulgur Pilavı"
                     },
                     {
-                        "id": "yogurtlu_pancar",
-                        "name": "Yoğurtlu Pancar"
+                        "id": "kuru_cacik",
+                        "name": "Kuru Cacık"
                     },
                     {
-                        "id": "etsiz_nohut_yemegi",
-                        "name": "*Etsiz Nohut Yemeği"
+                        "id": "etsiz_patates",
+                        "name": "*Etsiz Patates"
                     }
                 ],
                 "aksam": null
@@ -661,24 +661,24 @@
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "ispanak_corbasi",
-                        "name": "Ispanak Çorbası"
+                        "id": "peskutan_corbasi",
+                        "name": "Peskütan Çorbası"
                     },
                     {
-                        "id": "tas_kebabi",
-                        "name": "Tas Kebabı"
+                        "id": "tavuk_bagetpat_kiz",
+                        "name": "Tavuk Baget/Pat Kız."
                     },
                     {
-                        "id": "bulgur_pilavi",
-                        "name": "Bulgur Pilavı"
+                        "id": "pirinc_pilavi",
+                        "name": "Pirinç Pilavı"
                     },
                     {
                         "id": "meyve",
                         "name": "Meyve"
                     },
                     {
-                        "id": "etsiz_patates_yemegi",
-                        "name": "*Etsiz Patates Yemeği"
+                        "id": "etsiz_mantar_yemegi",
+                        "name": "*Etsiz mantar Yemeği"
                     }
                 ],
                 "aksam": null
@@ -692,24 +692,24 @@
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "sehriye_corbasi",
-                        "name": "Şehriye  Çorbası"
+                        "id": "kirmizi_mercimek_corbasi",
+                        "name": "Kırmızı Mercimek Çorbası"
                     },
                     {
-                        "id": "mantar_soslu_sahan_kofte",
-                        "name": "Mantar Soslu Sahan Köfte"
+                        "id": "etli_nohut",
+                        "name": "Etli Nohut"
                     },
                     {
-                        "id": "eriste",
-                        "name": "Erişte"
+                        "id": "melek_pilavi",
+                        "name": "Melek Pilavı"
                     },
                     {
-                        "id": "sup",
-                        "name": "Sup"
+                        "id": "salata",
+                        "name": "Salata"
                     },
                     {
-                        "id": "mantar_sote",
-                        "name": "*Mantar Sote"
+                        "id": "etsiz_nohut",
+                        "name": "*Etsiz Nohut"
                     }
                 ],
                 "aksam": null
@@ -723,24 +723,24 @@
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "ezogelin_corbasi",
-                        "name": "Ezogelin Çorbası"
+                        "id": "mantar_corbasi",
+                        "name": "Mantar Çorbası"
                     },
                     {
-                        "id": "tabuk_bagetpatates_kizartmasi",
-                        "name": "Tabuk Baget/Patates Kızartması"
+                        "id": "izmir_kofte",
+                        "name": "İzmir Köfte"
                     },
                     {
-                        "id": "pirinc_pilavi",
-                        "name": "Pirinç Pilavı"
+                        "id": "su_boregi",
+                        "name": "Su böreği"
                     },
                     {
-                        "id": "asure",
-                        "name": "Aşure"
+                        "id": "meyve",
+                        "name": "Meyve"
                     },
                     {
-                        "id": "etsiz_kuru_fasulye_yemegi",
-                        "name": "*Etsiz Kuru Fasülye Yemeği"
+                        "id": "etsiz_ispanak_yemegi",
+                        "name": "*Etsiz Ispanak Yemeği"
                     }
                 ],
                 "aksam": null
@@ -754,24 +754,24 @@
                 "kahvalti": [],
                 "oglen": [
                     {
-                        "id": "peskutan_corbasi",
-                        "name": "Peskütan Çorbası"
+                        "id": "ezogelin_corbasi",
+                        "name": "Ezogelin Çorbası"
                     },
                     {
-                        "id": "etli_taze_fasulye",
-                        "name": "Etli Taze Fasülye"
+                        "id": "kiymali_pirasa",
+                        "name": "Kıymalı Pırasa"
                     },
                     {
                         "id": "soslu_makarna",
                         "name": "Soslu Makarna"
                     },
                     {
-                        "id": "meyve",
-                        "name": "Meyve"
+                        "id": "asure",
+                        "name": "Aşure"
                     },
                     {
-                        "id": "etsiz_taze_fasulye_yemegi",
-                        "name": "*Etsiz Taze  Fasülye Yemeği"
+                        "id": "etsiz_pirasa",
+                        "name": "*Etsiz Pırasa"
                     }
                 ],
                 "aksam": null
